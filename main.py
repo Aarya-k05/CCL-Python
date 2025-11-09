@@ -3,4 +3,4 @@ app = Flask(__name__)
 
 @app.route('/')
 def home():
-    return "Hello from AWS App Runner by Arjun!"
+    return "Hello from the other sideeee"
